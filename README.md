@@ -4,7 +4,7 @@ Türkiye'den ihracat yapmak isteyen üretici ve toptancılar için ücretsiz ara
 
 **Müşteri garantisi vermez, sizin yerinize hiçbir mesaj göndermez.**
 
-> **Deneme sürümü.** Ülke, kural ve firma bulma adımları farklı yapay zekâlarda denendi. Puanlama, mesaj ve katalog adımları baştan sona henüz denenmedi. Yapay zekâ hata yapabilir: bir firmaya yazmadan önce sitesini, ürününü ve iletişim bilgisini kendiniz kontrol edin.
+> **Deneme sürümü.** Yapay zekâ hata yapabilir: bir firmaya yazmadan önce sitesini, ürününü ve iletişim bilgisini kendiniz kontrol edin.
 
 ## Hangisi bana uygun?
 
